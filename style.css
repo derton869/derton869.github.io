@@ -1,0 +1,109 @@
+.bg-navbar {
+    background-color: lightblue;
+}
+.navbar-brand {
+    font-family: Viga;
+}
+.hero {
+    background-color: #DAF9DE;
+    min-height: 300px;
+    padding-bottom: 50px;
+    margin-top: 50px;
+}
+.hero-heading {
+    font-family: Viga;
+    margin-top: 80px;
+}
+.hero .btn-hubungi {
+    background-color: #F6FFDC;
+    padding: 20px;
+    border: 0;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-top: 50px;
+    color: black;
+}
+.hero .btn-hubungi:hover {
+    background-color: #6367FF;
+    color: white;
+}
+.hero .img-fluid {
+    margin-top: 50px;
+}
+
+
+/* promotion */
+.promotion {
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+.promotion .heading-promotion {
+    font-family: Viga;
+    text-align: center;
+    padding-bottom: 50px;
+}
+.promotion .card {
+    border: 1px solid #6367FF;
+}
+
+/* service */
+.service {
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+.service .heading-service {
+    font-family: Viga;
+    padding-bottom: 50px;
+}
+
+
+/* FaQ */
+.faq {
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+.faq .heading-faq {
+    font-family: Viga;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+
+/* Footer */
+.footer {
+    background-color: #6367FF;
+    padding: 50px;
+    color: white;
+    margin-top: 100px;
+}
+
+
+/* about */
+.about {
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+.about .heading-about {
+    font-family: Viga;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+/* Contact */
+.contact {
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+.contact .heading-contact {
+    font-family: Viga;
+    text-align: center;
+    padding-bottom: 50px;
+}
+.contact .medsos {
+    text-decoration: none;
+    color: black;
+}
+.contact .btn-contact {
+    background-color: #6367FF;
+    color: white;
+}
